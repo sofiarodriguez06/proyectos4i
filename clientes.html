@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes</title>
+    <style>
+        /* Mismo estilo de arriba */
+        * { box-sizing: border-box; font-family: 'Comic Sans MS', sans-serif; }
+        body { margin: 20px; background-color: #f1f1f1; }
+        header { background-color: #80bfff; padding: 40px; text-align: center; font-size: 40px; color: white; }
+        .container { display: flex; background-color: white; margin-top: 5px; }
+        nav { flex: 20%; background-color: #80bfff; padding: 20px; }
+        nav a { display: block; color: blue; padding: 8px 0; text-decoration: underline; font-weight: bold; }
+        main { flex: 80%; padding: 15px; background-color: #b3ecff; }
+        table { width: 100%; border-collapse: collapse; background-color: white; font-size: 13px; }
+        th, td { border: 2px solid #80bfff; padding: 8px; text-align: left; }
+        th { background-color: #80bfff; color: white; }
+    </style>
+</head>
+<body>
+    <header>REGISTRO DE CLIENTES (ANIMALES)</header>
+    <div class="container">
+        <nav>
+            <a href="index.html">INICIO</a>
+            <a href="propietarios.html">PROPIETARIOS</a>
+            <a href="clientes.html">CLIENTES</a>
+            <a href="medicos.html">MEDICOS</a>
+            <a href="citas.html">CITAS</a>
+        </nav>
+        <main>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th><th>ID_clientes</th><th>Animal</th><th>Motivo</th><th>Peso</th><th>Temp</th><th>Rabia</th><th>Sarna</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Max</td><td>P001</td><td>Perro</td><td>Vacuna</td><td>25kg</td><td>38.5</td><td>Si</td><td>No</td></tr>
+                    <tr><td>Luna</td><td>P002</td><td>Gato</td><td>Peso</td><td>4kg</td><td>38.1</td><td>Si</td><td>Si</td></tr>
+                    <tr><td>Rocky</td><td>P003</td><td>Perro</td><td>Dental</td><td>8kg</td><td>38.7</td><td>Si</td><td>No</td></tr>
+                    <tr><td>Mia</td><td>P004</td><td>Gato</td><td>Oído</td><td>3kg</td><td>39.2</td><td>Si</td><td>No</td></tr>
+                    <tr><td>Toby</td><td>P005</td><td>Perro</td><td>Trauma</td><td>5kg</td><td>38.4</td><td>No</td><td>No</td></tr>
+                    <tr><td>Bella</td><td>P006</td><td>Perro</td><td>Rutina</td><td>22kg</td><td>38.6</td><td>Si</td><td>Si</td></tr>
+                    <tr><td>Coco</td><td>P007</td><td>Ave</td><td>Corte</td><td>0.1kg</td><td>40.2</td><td>N/A</td><td>No</td></tr>
+                    <tr><td>Simbá</td><td>P008</td><td>Gato</td><td>Cirugía</td><td>4kg</td><td>38.3</td><td>Si</td><td>No</td></tr>
+                    <tr><td>Bruno</td><td>P009</td><td>Perro</td><td>Piel</td><td>30kg</td><td>38.8</td><td>Si</td><td>Si</td></tr>
+                    <tr><td>Pelusa</td><td>P010</td><td>Gato</td><td>Gusanos</td><td>3kg</td><td>38.2</td><td>Si</td><td>No</td></tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+</body>
+</html>

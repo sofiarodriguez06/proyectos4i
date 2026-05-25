@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Propietarios</title>
+    <style>
+        * { box-sizing: border-box; font-family: 'Comic Sans MS', sans-serif; }
+        body { margin: 20px; background-color: #f1f1f1; }
+        header { background-color: #80bfff; padding: 40px; text-align: center; font-size: 40px; color: white; }
+        .container { display: flex; background-color: white; margin-top: 5px; }
+        nav { flex: 20%; background-color: #80bfff; padding: 20px; }
+        nav a { display: block; color: blue; padding: 8px 0; text-decoration: underline; font-weight: bold; }
+        main { flex: 80%; padding: 15px; background-color: #b3ecff; }
+        table { width: 100%; border-collapse: collapse; background-color: white; font-size: 14px; }
+        th, td { border: 2px solid #80bfff; padding: 10px; text-align: left; }
+        th { background-color: #80bfff; color: white; }
+        tr:nth-child(even) { background-color: #e6f7ff; }
+        footer { background-color: #80bfff; padding: 15px; text-align: center; color: white; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <header>REGISTRO DE PROPIETARIOS</header>
+    <div class="container">
+        <nav>
+            <a href="index.html">INICIO</a>
+            <a href="propietarios.html">PROPIETARIOS</a>
+            <a href="clientes.html">CLIENTES</a>
+            <a href="medicos.html">MEDICOS</a>
+            <a href="citas.html">CITAS</a>
+        </nav>
+        <main>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th><th>ID_cliente</th><th>Dirección</th><th>Razón visitas</th><th>Teléfono</th><th>Correo</th><th>Mascota</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Carlos Mendoza</td><td>C001</td><td>Av. de la Raza #4512</td><td>Vacunas</td><td>656-123-4567</td><td>carlos@mail.com</td><td>Max</td></tr>
+                    <tr><td>Ana Gómez</td><td>C002</td><td>Calle Ignacio Mejía #890</td><td>Control</td><td>656-234-5678</td><td>ana@mail.com</td><td>Luna</td></tr>
+                    <tr><td>Jorge Herrera</td><td>C003</td><td>Av. Tecnológico #2540</td><td>Dental</td><td>656-345-6789</td><td>jorge@mail.com</td><td>Rocky</td></tr>
+                    <tr><td>María Fuentes</td><td>C004</td><td>Calle Gomez Morín #1025</td><td>Oído</td><td>656-456-7890</td><td>maria@mail.com</td><td>Mia</td></tr>
+                    <tr><td>Pedro Infante</td><td>C005</td><td>Paseo Victoria #3610</td><td>Cojera</td><td>656-567-8901</td><td>pedro@mail.com</td><td>Toby</td></tr>
+                    <tr><td>Lucía Ríos</td><td>C006</td><td>Av. Plutarco Calles #1420</td><td>Chequeo</td><td>656-678-9012</td><td>lucia@mail.com</td><td>Bella</td></tr>
+                    <tr><td>Ricardo Soto</td><td>C007</td><td>Calle 16 Septiembre #520</td><td>Plumas</td><td>656-789-0123</td><td>ricardo@mail.com</td><td>Coco</td></tr>
+                    <tr><td>Elena Delgado</td><td>C008</td><td>Av. López Mateos #1845</td><td>Cirugía</td><td>656-890-1234</td><td>elena@mail.com</td><td>Simbá</td></tr>
+                    <tr><td>Fernando Plaza</td><td>C009</td><td>Blvd. Tomás Fernández #7</td><td>Alergia</td><td>656-901-2345</td><td>fer@mail.com</td><td>Bruno</td></tr>
+                    <tr><td>Sofía Rodríguez</td><td>C010</td><td>Av. Ejercito Nac. #6315</td><td>Parásitos</td><td>656-012-3456</td><td>sofia@mail.com</td><td>Pelusa</td></tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+</body>
+</html>
